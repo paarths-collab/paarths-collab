@@ -1,12 +1,12 @@
-<img align="right" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="50%" alt="developer room animation"/>
+<img align="right" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="45%" alt="developer room animation"/>
 
 ### Hi, I'm Paarth 👋
 
 I design agents, build experiences and automate workflows, from dev tools like hstack to apps like Handoff.
 
-- 🤖 **AI & Full-Stack Engineering Intern** @ [Digital Crew](https://paarth.studio/work/prof/digital-crew/) (Paris, May – Nov 2026): research engines for Claire, outbound workflows for Max, MCP servers for Hermes Agent
-- 🚢 **AI & Full-Stack Engineering Intern** @ [Shipyard](https://paarth.studio/work/prof/shipyard/) (Switzerland, Mar – May 2026): model routing that cut inference costs by 40%, Paula's responses from 12–30s down to 4–8s
-- 📈 **Freelance AI Engineer**, [NSE Market Intelligence](https://paarth.studio/work/prof/nse-market-intelligence/) (Mar – Apr 2026): NSE filings scored by an LLM and delivered to Telegram in under a minute
+- 🤖 AI & Full-Stack Engineering Intern @ **Digital Crew**
+- 🚢 Previously AI & Full-Stack Engineering Intern @ **Shipyard**
+- 📈 Freelance AI Engineer, **NSE Market Intelligence**
 - 🌍 Open source: OpenSRE, aden-hive
 - 📫 Open to helping you build solutions that solve real problems
 
@@ -22,6 +22,56 @@ I design agents, build experiences and automate workflows, from dev tools like h
 </div>
 
 ---
+
+### 💼 Experience
+
+<table>
+  <tr>
+    <th width="28%" align="left">Company</th>
+    <th align="left">Highlights</th>
+  </tr>
+  <tr>
+    <td valign="top">
+      🇫🇷 <b><a href="https://paarth.studio/work/prof/digital-crew/">Digital Crew</a></b><br/>
+      AI &amp; Full-Stack Engineering Intern<br/>
+      <sub>Paris · May – Nov 2026</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>Built multi-stage research workflows for <b>Claire</b>, with every claim traceable to its source</li>
+        <li>Built prospecting and outreach workflows for <b>Max</b>, plus MCP servers that expose them to Hermes Agent</li>
+        <li>Added resumable job queues, rate limiting and circuit breakers for long-running research</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      🇨🇭 <b><a href="https://paarth.studio/work/prof/shipyard/">Shipyard</a></b><br/>
+      AI &amp; Full-Stack Engineering Intern<br/>
+      <sub>Switzerland · Mar – May 2026</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>Built a model router that <b>cut inference costs by 40%</b></li>
+        <li>Brought Paula's response times from <b>12–30s down to 4–8s</b></li>
+        <li>Rebuilt the full frontend, from the project board to Paula's chat interface</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      📈 <b><a href="https://paarth.studio/work/prof/nse-market-intelligence/">NSE Market Intelligence</a></b><br/>
+      Freelance AI Engineer<br/>
+      <sub>Mar – Apr 2026</sub>
+    </td>
+    <td valign="top">
+      <ul>
+        <li>Scored NSE filings with an LLM and delivered material ones to Telegram <b>in under a minute</b></li>
+        <li>Merged duplicate reports so each filing triggers exactly one alert</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ### 🛠️ Featured builds
 
@@ -40,6 +90,7 @@ I design agents, build experiences and automate workflows, from dev tools like h
 **More work and the stories behind it at [paarth.studio](https://paarth.studio/)**
 
 </div>
+
 ---
 
 ### 📈 Stats

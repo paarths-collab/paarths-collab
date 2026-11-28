@@ -1,8 +1,12 @@
+<div align="center">
+  <a href="https://paarth.studio/"><img src="website-button.svg" width="520" alt="Visit my website: paarth.studio"/></a>
+</div>
+
+<br/>
+
 <img align="right" src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="45%" alt="developer room animation"/>
 
 ### Hi, I'm Paarth 👋
-
-<a href="https://paarth.studio/"><img src="website-button.svg" width="440" alt="Visit my website: paarth.studio"/></a>
 
 I design agents, build experiences and automate workflows, from dev tools like hstack to apps like Handoff.
 

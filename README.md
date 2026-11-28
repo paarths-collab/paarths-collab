@@ -2,6 +2,8 @@
 
 ### Hi, I'm Paarth 👋
 
+<a href="https://paarth.studio/"><img src="website-button.svg" width="440" alt="Visit my website: paarth.studio"/></a>
+
 I design agents, build experiences and automate workflows, from dev tools like hstack to apps like Handoff.
 
 - 🤖 AI & Full-Stack Engineering Intern @ **Digital Crew**
@@ -16,7 +18,6 @@ I design agents, build experiences and automate workflows, from dev tools like h
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ffffff?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwOTk3MyIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D)](https://linkedin.com/in/paarth-gala-8105022a6)
 [![X](https://img.shields.io/badge/X-ffffff?style=flat-square&logo=x&logoColor=009973)](https://x.com/gala_paarth)
-[![Portfolio](https://img.shields.io/badge/paarth.studio-ffffff?style=flat-square&logo=googlechrome&logoColor=009973)](https://paarth.studio/)
 [![Email](https://img.shields.io/badge/Email-ffffff?style=flat-square&logo=gmail&logoColor=009973)](mailto:paarthgala1@gmail.com)
 
 </div>
@@ -72,6 +73,8 @@ I design agents, build experiences and automate workflows, from dev tools like h
     </td>
   </tr>
 </table>
+
+---
 
 ### 🛠️ Featured builds
 

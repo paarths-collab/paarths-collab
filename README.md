@@ -1,3 +1,5 @@
+<a href="https://paarth.studio/"><img src="banner.svg" width="100%" alt="Design. Build. Automate. Paarth Gala, AI and full-stack engineer"/></a>
+
 <div align="center">
   <a href="https://paarth.studio/"><img src="website-button.svg" width="520" alt="Visit my website: paarth.studio"/></a>
 </div>

@@ -39,15 +39,16 @@ I design agents, build experiences and automate workflows, from dev tools like h
   </tr>
   <tr>
     <td valign="top">
-      🇫🇷 <b><a href="https://paarth.studio/work/prof/digital-crew/">Digital Crew</a></b><br/>
+      🇫🇷 <b><a href="https://paarth.studio/work/prof/digital-crew/">Digital Crew Technologies</a></b><br/>
       AI &amp; Full-Stack Engineering Intern<br/>
-      <sub>Paris · May – Nov 2026</sub>
+      <sub>Paris, France (remote) · May – Nov 2026</sub>
     </td>
     <td valign="top">
       <ul>
-        <li>Built multi-stage research workflows for <b>Claire</b>, with every claim traceable to its source</li>
-        <li>Built prospecting and outreach workflows for <b>Max</b>, plus MCP servers that expose them to Hermes Agent</li>
-        <li>Added resumable job queues, rate limiting and circuit breakers for long-running research</li>
+        <li>Developed MCP tools and optimized tool discovery across <b>473 operations</b>. Benchmarks showed <b>83.7% lower token usage</b> and <b>51.6% lower inference costs</b>.</li>
+        <li>Built company, competitor, and pricing research for <b>Claire</b> with findings users could trace to their sources. Connected prospect discovery, CRM data, and outreach for <b>Max</b>.</li>
+        <li>Built automated testing for <b>Jeanne</b> to discover and verify user journeys and detect regressions.</li>
+        <li>Worked on customer lifecycle automation for <b>Camille</b>, candidate assessments for <b>Sophie</b>, and SEO and competitor monitoring for <b>Kate</b>.</li>
       </ul>
     </td>
   </tr>

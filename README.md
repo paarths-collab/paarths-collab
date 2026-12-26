@@ -63,7 +63,6 @@ I design agents, build experiences and automate workflows, from dev tools like h
       <ul>
         <li>Built a model router that <b>cut inference costs by 40%</b></li>
         <li>Brought Paula's response times from <b>12–30s down to 4–8s</b></li>
-        <li>Rebuilt the full frontend, from the project board to Paula's chat interface</li>
       </ul>
     </td>
   </tr>

@@ -47,11 +47,9 @@ I design agents, build experiences and automate workflows, from dev tools like h
     </td>
     <td valign="top">
       <ul>
-        <li><b>Max (AI Sales) &amp; Claire (AI Research)</b> — Sales automation, prospect discovery, lead qualification, CRM integrations, email and LinkedIn outreach, meeting intelligence, and research on companies, competitors, products, pricing, and markets.</li>
-        <li><b>Camille (AI Customer Success) &amp; Sophie (AI Recruitment)</b> — Customer intelligence, lifecycle automation, customer portals, predictive intelligence, talent sourcing, candidate assessments, AI interviews, and employee onboarding.</li>
-        <li><b>Kate (AI Marketing)</b> — SEO intelligence, website optimization, competitor monitoring, brand and content intelligence, and marketing automation.</li>
-        <li><b>Jeanne (AI Software Engineering)</b> — Automated end-to-end application testing, user journey discovery and verification, regression detection, and software quality assurance.</li>
-        <li><b>AI Infrastructure</b> — Developed MCP tools and optimized tool discovery across <b>473 operations</b>, reducing token usage by <b>83.7%</b> and inference costs by <b>51.6%</b> in benchmarks.</li>
+        <li>Built research and sales automation workflows for <b>Claire</b> and <b>Max</b>, covering market research, prospect discovery, CRM integrations, and outreach.</li>
+        <li>Contributed to AI workers across customer success, recruitment, marketing, and software testing, including <b>Camille, Sophie, Kate, and Jeanne</b>.</li>
+        <li>Developed MCP tools and optimized tool discovery across <b>473 operations</b>, reducing token usage by <b>83.7%</b> and inference costs by <b>51.6%</b> in benchmarks.</li>
       </ul>
     </td>
   </tr>

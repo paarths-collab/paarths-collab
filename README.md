@@ -63,6 +63,8 @@ I design agents, build experiences and automate workflows, from dev tools like h
       <ul>
         <li>Built a model router that <b>cut inference costs by 40%</b></li>
         <li>Brought Paula's response times from <b>12–30s down to 4–8s</b></li>
+        <li>Analyzed recurring agent failures to refine model routing and build reusable skills for Paula</li>
+        <li>Updated Shipyard's frontend, including the project board and Paula's chat interface</li>
       </ul>
     </td>
   </tr>

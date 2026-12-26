@@ -12,9 +12,11 @@
 
 I design agents, build experiences and automate workflows, from dev tools like hstack to apps like Handoff.
 
+- 🚀 Founder of **TripSync** and **SocioCollab**
 - 🤖 AI & Full-Stack Engineering Intern @ **Digital Crew**
 - 🚢 Previously AI & Full-Stack Engineering Intern @ **Shipyard**
 - 📈 Freelance AI Engineer, **NSE Market Intelligence**
+- 🎓 Research Fellow @ **SimPPL**
 - 🌍 Open source: OpenSRE, aden-hive
 - 📫 Open to helping you build solutions that solve real problems
 
